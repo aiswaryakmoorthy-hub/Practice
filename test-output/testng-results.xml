@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T13:12:04 IST" name="Failed suite [Default suite]" finished-at="2026-03-09T13:12:13 IST" duration-ms="9082">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T13:12:04 IST" name="Default test(failed)" finished-at="2026-03-09T13:12:13 IST" duration-ms="9082">
+      <class name="testScripts.Practiceautomationblogspot">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testScripts.Practiceautomationblogspot@49438269]" started-at="2026-03-09T13:12:04 IST" name="setup" finished-at="2026-03-09T13:12:12 IST" duration-ms="7816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="multiselect()[pri:0, instance:testScripts.Practiceautomationblogspot@49438269]" started-at="2026-03-09T13:12:12 IST" name="multiselect" finished-at="2026-03-09T13:12:13 IST" duration-ms="1115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiselect -->
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:testScripts.Practiceautomationblogspot@49438269]" started-at="2026-03-09T13:12:13 IST" name="teardown" finished-at="2026-03-09T13:12:13 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=multiselect status=SUCCESS method=Practiceautomationblogspot.multiselect()[pri:0, instance:testScripts.Practiceautomationblogspot@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testScripts.Practiceautomationblogspot -->
+    </test> <!-- Default test(failed) -->
+  </suite> <!-- Failed suite [Default suite] -->
+</testng-results>
