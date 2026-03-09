@@ -183,7 +183,7 @@ for (WebElement value:actualoptionvalues) {
   		
   		//extentTest.log(Status.FAIL, result.getThrowable().getMessage());
   		String path =Utility.getScreenshotPath(driver);
-  		System.out.println("screenshots are placed in the mentioned path modified in Git hub"+path);
+  		System.out.println("screenshots are placed in the mentioned path modified in Git hub 2"+path);
   		//extentTest.fail(MediaEntityBuilder.createScreenCaptureFromPath(path).build());
   		
   }
